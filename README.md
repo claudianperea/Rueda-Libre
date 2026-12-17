@@ -82,7 +82,7 @@ Agregar aquí capturas reales después de abrir el sitio:
 
 ## Bitácora
 
-Consulta [`bitacora.txt`](bitacora.txt) para el detalle de los mini retos, decisiones, correcciones y pruebas pendientes.
+Consulta [`bitacora.txt`](bitacora.md) para el detalle de los mini retos, decisiones, correcciones y pruebas pendientes.
 
 ## Autoría
 
