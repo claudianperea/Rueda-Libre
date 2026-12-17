@@ -637,3 +637,35 @@ git push origin main
 | Semana 3, día 1 | Prototipo, CLI preparada, botones, cards y kit de componentes creados. | Instalar CLI localmente y probar teclado/publicación. |
 | Semana 3, día 2 | Landing, responsive por clases, tema, modo oscuro y comparación preliminar creados. | Probar resoluciones/contraste y medir recursos Bootstrap en Network. |
 | Semana 3, día 3 | Formulario, integración, planes y README creados. | Ejecutar pruebas, validador W3C, publicación y demo. |
+
+
+# Trayectoria 2
+
+## Semana 1: Dia 1
+
+## Reto 1
+### Contexto
+“un sitio informa; un sitio con JavaScript responde”
+Rueda Libre v2.0 ya tiene tres páginas con Bootstrap (Inicio, Tarifas y rutas, Reservas). El cliente quiere que, antes de tocar la interfaz, el equipo prepare la lógica del cotizador: cuánto paga un cliente según el tipo de bicicleta, el plan y la cantidad.
+
+### Objetivo
+Conectar JavaScript al sitio de Rueda Libre y calcular cotizaciones en consola con las tarifas reales del cliente.
+
+### Desarrollo
+Para el desarrolo de la activida utilice constantes arrays y objetos.
+
+#### Tabla de trarifas
+| (índice) | bicicleta | hora | medioDia | diaCompleto |
+|---:|---|---:|---:|---:|
+| 0 | Urbana | 10000 | 30000 | 50000 |
+| 1 | Montaña | 15000 | 45000 | 70000 |
+| 2 | Eléctrica | 25000 | 70000 | 110000 |
+
+### Evidencia de desarrollo
+
+**Ejecucion en consola de git:**
+- ![alt text](image.png)
+
+
+**Ejecucion de codigo en la consola de navegador:**
+- ![alt text](image-1.png)
